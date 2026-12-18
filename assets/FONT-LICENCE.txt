@@ -1,0 +1,34 @@
+heros-regular.woff2 and heros-bold.woff2 are web subsets of TeX Gyre Heros 2.004
+by GUST (B. Jackowski and J. M. Nowacki), released under the GUST Font License:
+https://www.gust.org.pl/projects/e-foundry/licenses
+
+License:
+  % Copyright 2007--2009 for TeX Gyre extensions by B. Jackowski
+  % and J.M. Nowacki (on behalf of TeX Users Groups).
+  % Vietnamese characters were added by Han The Thanh.
+  %
+  % This work can be freely used and distributed under
+  % the GUST Font License (GFL -- see GUST-FONT-LICENSE.txt)
+  % which is actually an instance of the LaTeX Project Public License
+  % (LPPL -- see http://www.latex-project.org/lppl.txt ).
+  %
+  % This work has the maintenance status "maintained". The Current Maintainer
+  % of this work is Bogus\l{}aw Jackowski and Janusz M. Nowacki.
+  %
+  % This work consists of the files listed
+  % in the MANIFEST-TeX-Gyre-Heros.txt file.
+
+###########################################################################
+############         A BRIEF DESCRIPTION OF THE PACKAGE        ############
+###########################################################################
+
+The current package contains the most recent version of the TeX Gyre
+Adventor family of fonts in the PostScript Type 1 and OpenType formats.
+--
+under the GUST Font License (see above) which is actually
+an instance of the LaTeX Project Public License
+(LPPL; see http://www.latex-project.org/lppl.txt ).
+
+                           *   *   *
+
+The package consists of the files in the directories conforming

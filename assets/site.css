@@ -1,0 +1,89 @@
+/* mediainnovation.eu
+   White wall, black type, one colour per research theme.
+   The typeface is TeX Gyre Heros, a free Helvetica cut served from this folder,
+   so the site looks the same on every computer. Licence: assets/FONT-LICENCE.txt */
+@font-face{font-family:Heros;src:url(heros-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Heros;src:url(heros-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  color-scheme:light;
+  --white:#fff;--black:#000;--grey:#6a6a6a;--rule:#d9d9d9;
+  --blue:#0038ff;--red:#ff2a1a;--yellow:#ffd500;--green:#00a651;
+  --pad:clamp(20px,4.4vw,72px);
+  --room:clamp(96px,15vw,232px);
+  --gap:clamp(20px,2.6vw,40px);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:40px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--black);
+  font:400 18px/1.5 Heros,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+.nb{white-space:nowrap}
+svg{display:block;width:100%;height:auto;overflow:visible}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{color:var(--blue);text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:var(--pad);top:12px;background:#fff;padding:8px;z-index:9}
+
+/* shared type */
+.giant{font-weight:700;font-size:clamp(56px,11.4vw,208px);line-height:.88;letter-spacing:-.05em;text-wrap:balance}
+.large{font-weight:700;font-size:clamp(40px,5.6vw,96px);line-height:.95;letter-spacing:-.04em;text-wrap:balance}
+.say{font-size:clamp(27px,3.2vw,52px);line-height:1.14;letter-spacing:-.022em;text-wrap:pretty}
+.label{font-size:16px;line-height:1.45}
+.label p+p,.prose p+p{margin-top:1em}
+.quiet{color:var(--grey)}
+.prose{max-width:34em}
+
+/* rooms */
+main>section{padding:var(--room) var(--pad) 0}
+main>section:first-of-type{padding-top:clamp(40px,6vw,96px)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+
+/* header */
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px;padding:20px var(--pad) 0;font-size:18px}
+.top a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:0 clamp(16px,2.2vw,34px)}
+.top a:hover{text-decoration:underline}
+.top [aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+
+/* theme squares */
+.sq{display:inline-block;width:.72em;height:.72em;background:var(--c);flex:none}
+.evolution{--c:var(--black)}.crossmedia{--c:var(--green)}.data{--c:var(--blue)}.value{--c:var(--yellow)}.decentral{--c:var(--red)}
+
+/* buttons */
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.act{min-height:44px;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.act:hover{color:var(--blue);text-decoration-thickness:2px}
+
+/* black room */
+.dark{background:var(--black);color:var(--white);margin-top:var(--room);padding-bottom:var(--room)!important}
+.dark a:hover{color:var(--yellow)}
+.dark .quiet{color:#b4b4b4}
+.dark :focus-visible{outline-color:var(--yellow)}
+.books>li+li{margin-top:clamp(72px,9vw,144px)}
+.books>li{align-items:end}
+.books .cover{grid-column:1/4;width:100%;height:auto;outline:1px solid rgba(255,255,255,.16)}
+.books .text{grid-column:5/-1}
+.books .label{margin-top:clamp(20px,2vw,32px);max-width:34em}
+.books .large a{text-decoration:none}
+.books .large a:hover{text-decoration:underline;text-decoration-thickness:.05em;text-underline-offset:.1em}
+
+/* footer */
+footer{padding:var(--room) var(--pad) 40px}
+footer .large a{text-decoration:none;overflow-wrap:anywhere}
+footer .large{font-size:clamp(30px,5.6vw,96px)}
+footer ul{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:clamp(40px,5vw,72px)}
+footer li a{display:inline-flex;align-items:center;min-height:44px}
+footer p{margin-top:8px}
+
+[hidden]{display:none!important}
+
+@media(max-width:820px){
+  body{font-size:17px}
+  .top{font-size:17px}
+  .books .cover{grid-column:1/8}
+  .books .text{grid-column:1/-1;margin-top:28px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
